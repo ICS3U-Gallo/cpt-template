@@ -1,4 +1,4 @@
-# ICS2O - Computer Science CPT
+# ICS3U - Computer Science CPT
 
 ### Game Title
 Describe your game here.
