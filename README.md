@@ -33,6 +33,8 @@ for x in range(100, 500, 50):
 - Variables
 - If statements `if/elif/else`
 - Loops
+- Lists
+- Functions
 - Formatting and naming conventions
 
 ## Submission
