@@ -46,6 +46,3 @@ Each group member is to submit a five minute explanation of their own code and h
 
 ### GitHub code
 Be sure to constantly update your GitHub repository.
-
-# Working alone and want a detailed template to follow?
-https://gist.github.com/MrGallo/9581a6d7a71f1532a870472934ff3e36#working-alone-and-want-a-detailed-template-to-follow
