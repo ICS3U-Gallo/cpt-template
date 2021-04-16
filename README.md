@@ -31,10 +31,31 @@ for x in range(100, 500, 50):
 
 ## Requirements
 - Variables
-- If statements `if/elif/else`
+- If statements
+    - `if/elif/else`
+    - Boolean statement
+    - Boolean operator
+    - Comparison operator
+    - condition
 - Loops
+    - Iterate
+    - condition
+    - loop/counter/accumulator variable
+    - break
+    - continue
 - Lists
+    - initialize
+    - append
+    - iterate/traverse
+    - element
+    - index
 - Functions
+    - parameter
+    - argument
+    - return (type)
+    - annotation
+    - docstring
+    - global/local/parameter variables
 - Formatting and naming conventions
 
 ## Submission
@@ -45,6 +66,8 @@ Each group is to submit one play-through video (Five minutes) and explain it.
 
 ### Code explanation video
 Each group member is to submit a five minute explanation of their own code and how it works. You must find examples of each of the topics in the requirements. If you have too many to show, just show your best work. The video's filename *must* include your full name.
+
+**Please note:** The code explanation video is supposed to be an explanation of your code and how it works. You must use technical language to show me you know what these concepts are. This is not a video where you only say "here is a function I wrote". See the sub-topics under the requirements for key words you should know and use.
 
 ### GitHub code
 Be sure to constantly update your GitHub repository.
