@@ -19,7 +19,7 @@ If your group doesn't pull their weight, I will make adjustments in the **End-pr
 If you are in a group, only one person will sumbit on behalf of the entire group.
 
 ### Promo Video
-Each group is to submit one promo video one minute in length. If your game is exceptional, I will use this video in a YouTube playlist and portions of it on social media. Please ensure you use first names only and **don't mention any personal information**.
+Each group is to submit one promo video one minute in length. If your game is exceptional, I will use this video in a YouTube playlist and portions of it on social media. Please ensure you use first names only and **don't mention any personal information**. This video must show and prove all requirements from the "**End product**" section of the mark breakdown. No other video or code submitted will apply to that section.
 
 ### Code explanation video
 Each group member is to submit a five minute explanation of their own code and how it works. You must find examples of each of the topics in the requirements. If you have too many to show, just show your best work. The video's filename *must* include your full name.
