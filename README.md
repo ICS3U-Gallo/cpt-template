@@ -24,7 +24,7 @@ Each group is to submit one promo video one minute in length. If your game is ex
 ### Code explanation video
 Each group member is to submit a five minute explanation of their own code and how it works. You must find examples of each of the topics in the requirements. If you have too many to show, just show your best work. The video's filename *must* include your full name.
 
-**Please note:** The code explanation video is supposed to be an explanation of your code and how it works. You must use technical language to show me you know what these concepts are. This is not a video where you only say "here is a function I wrote". See the sub-topics under the requirements for key words you should know and use.
+**Please note:** The code explanation video is supposed to be an explanation of your code and **how** it works - not just what it does. You must use technical language to show me you know what these concepts are. This is not a video where you only say "here is a function I wrote". Why did you choose to use a list? Why did you use a function? Use technical language without sounding like you are reading a script. See the sub-topics under the requirements for key words you should know and use.
 
 # ICS3U CPT Rubric
 
